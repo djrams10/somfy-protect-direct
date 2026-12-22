@@ -1,5 +1,10 @@
 # Somfy Protect Direct (beta)
 
+[![Open your Home Assistant instance and open a repository inside HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=djrams10&repository=somfy-protect-direct&category=integration)
+
+**Ajouter le dépôt à HACS / Add repository to HACS** — HACS must already be installed. Experimental preview; OAuth configuration is required before use.
+
+
 Independent, unofficial Home Assistant integration for Somfy Protect. Not affiliated with Somfy.
 
 ## Status / État
