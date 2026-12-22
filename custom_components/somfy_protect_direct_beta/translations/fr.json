@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Somfy Protect Direct Beta",
+        "description": "Bienvenue ! Connectez votre système de sécurité Somfy Protect à Home Assistant.\n\n• Synchronisation en temps réel\n• Surveillance des batteries\n• État de votre alarme\n\nLes commandes réelles sont désactivées par défaut et disponibles dans les options. Intégration communautaire indépendante de Somfy.",
+        "data": {
+          "username": "Adresse e-mail Somfy Protect",
+          "password": "Mot de passe"
+        }
+      },
+      "site": {
+        "title": "Sélectionnez votre maison",
+        "data": {
+          "site_id": "Maison"
+        }
+      },
+      "reconfigure": {
+        "title": "Modifier les identifiants",
+        "description": "Saisissez vos nouveaux identifiants Somfy Protect pour la maison actuelle.",
+        "data": {
+          "username": "Adresse e-mail Somfy Protect",
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connexion ou identification impossible.",
+      "no_sites": "Aucune maison compatible trouvée.",
+      "wrong_site": "Ce compte ne donne pas accès à la maison actuelle."
+    },
+    "abort": {
+      "already_configured": "Maison déjà configurée.",
+      "reconfigure_successful": "Identifiants mis à jour."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Réglages Somfy Protect Direct",
+        "menu_options": {
+          "credentials": "Modifier les identifiants",
+          "commands": "Commandes de l’alarme"
+        }
+      },
+      "commands": {
+        "title": "Commandes de l’alarme",
+        "data": {
+          "allow_control": "Autoriser les commandes réelles de l’alarme"
+        }
+      },
+      "credentials": {
+        "title": "Modifier les identifiants",
+        "description": "Saisissez vos nouveaux identifiants Somfy Protect pour la maison actuelle.",
+        "data": {
+          "username": "Adresse e-mail Somfy Protect",
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connexion ou identification impossible.",
+      "no_sites": "Aucune maison compatible trouvée.",
+      "wrong_site": "Ce compte ne donne pas accès à la maison actuelle."
+    }
+  }
+}
