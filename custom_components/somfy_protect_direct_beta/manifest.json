@@ -1,6 +1,6 @@
 {
   "domain": "somfy_protect_direct_beta",
-  "name": "Somfy Protect Direct Beta",
+  "name": "Somfy Protect Direct",
   "version": "0.2.0-beta.1",
   "config_flow": true,
   "iot_class": "cloud_push",
