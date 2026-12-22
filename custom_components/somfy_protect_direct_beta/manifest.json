@@ -1,0 +1,13 @@
+{
+  "domain": "somfy_protect_direct_beta",
+  "name": "Somfy Protect Direct Beta",
+  "version": "0.2.0-beta.1",
+  "config_flow": true,
+  "iot_class": "cloud_push",
+  "requirements": [],
+  "codeowners": [
+    "@djrams10"
+  ],
+  "documentation": "https://github.com/djrams10/somfy-protect-direct",
+  "issue_tracker": "https://github.com/djrams10/somfy-protect-direct/issues"
+}
