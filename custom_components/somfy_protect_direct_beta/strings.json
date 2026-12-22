@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Somfy Protect Direct Beta",
+        "description": "Welcome! Connect your Somfy Protect security system to Home Assistant.\n\n• Real-time synchronization\n• Battery monitoring\n• Alarm status\n\nReal alarm commands are disabled by default and available in options. Independent community integration.",
+        "data": {
+          "username": "Somfy Protect email",
+          "password": "Password"
+        }
+      },
+      "site": {
+        "title": "Select your home",
+        "data": {
+          "site_id": "Home"
+        }
+      },
+      "reconfigure": {
+        "title": "Change credentials",
+        "description": "Enter new Somfy Protect credentials for the current home.",
+        "data": {
+          "username": "Somfy Protect email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect or sign in.",
+      "no_sites": "No compatible home found.",
+      "wrong_site": "This account cannot access the current home."
+    },
+    "abort": {
+      "already_configured": "Home already configured.",
+      "reconfigure_successful": "Credentials updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Somfy Protect Direct settings",
+        "menu_options": {
+          "credentials": "Change credentials",
+          "commands": "Alarm commands"
+        }
+      },
+      "commands": {
+        "title": "Alarm commands",
+        "data": {
+          "allow_control": "Allow real alarm commands"
+        }
+      },
+      "credentials": {
+        "title": "Change credentials",
+        "description": "Enter new Somfy Protect credentials for the current home.",
+        "data": {
+          "username": "Somfy Protect email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect or sign in.",
+      "no_sites": "No compatible home found.",
+      "wrong_site": "This account cannot access the current home."
+    }
+  }
+}
